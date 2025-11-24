@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SaveTheDate//EN
+BEGIN:VEVENT
+UID:church2026@example.com
+DTSTAMP:20250101T120000Z
+DTSTART;VALUE=DATE:20260912
+SUMMARY:Hochzeit Christin & Henrik – Kirchliche Trauung
+DESCRIPTION:Kirchliche Trauung in der Auferstehungskirche Nassig. Weitere Informationen folgen.
+END:VEVENT
+END:VCALENDAR
